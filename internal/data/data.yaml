@@ -34,7 +34,6 @@ lineups:
   - { day_of_week: mon, start_time: '23:30', title: 'ロメリア戦記', channel: ch9 }
   - { day_of_week: tue, start_time: '02:00', title: '魔法少女育成計画restart', channel: ch7 }
   - { day_of_week: tue, start_time: '21:30', title: '凶乱令嬢ニア・リストン', channel: ch9 }
-  - { day_of_week: wed, start_time: '00:00', title: '追放チート魔術師セカンドライフ謳歌', channel: ch7 }
   - { day_of_week: wed, start_time: '01:45', title: 'DARK MACHINE', channel: ch8 }
   - { day_of_week: wed, start_time: '23:00', title: '佐々木とピーちゃん', channel: ch9 }
   - { day_of_week: thu, start_time: '00:00', title: '転生したら剣でした', channel: ch9 }

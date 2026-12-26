@@ -1,7 +1,7 @@
 MAKEFLAGS += --warn-undefined-variables
 SHELL     := /bin/bash -euo pipefail
 
-all: build test lint print
+all: build test lint
 
 .PHONY: build
 build: server
@@ -40,7 +40,7 @@ lint:
 
 .PHONY: clean
 clean:
-	@rm -f server *.test *.out
+	@rm -f server *.test *.out docs/index.html
 
 .PHONY: print
 print: server
